@@ -1,0 +1,18 @@
+<!doctype html><html lang="fr" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ciné — films, séries et documentaires gratuits en français</title>
+<meta name="description" content="Documentaires, films entiers et séries gratuits, en français ou sous-titrés en français, trouvés sur tout le web.">
+<meta name="application-name" content="Ciné"><meta name="apple-mobile-web-app-title" content="Ciné"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#f3eee6">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./icons/icon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/styles.css"></head><body>
+<header><h1>Ciné</h1><p>Films, séries et documentaires gratuits en français · <b>Tout le web</b></p></header>
+<nav role="tablist" id="tabs"><button role="tab" data-m="">Documentaires</button><button role="tab" data-m="film">Films entiers</button><button role="tab" data-m="serie">Séries</button></nav>
+<h2 id="band"></h2>
+<form id="f" role="search"><div class="sb"><input id="q" type="search" autocomplete="off" aria-label="Recherche"><button type="button" id="x" aria-label="Effacer">×</button></div><button>Rechercher</button></form>
+<div class="bar"><select id="theme" aria-label="Genre"></select><select id="duree" aria-label="Durée"><option value="">Toutes durées</option><option value="court">Moins d'1 h</option><option value="moyen">1 h – 1 h 30</option><option value="long">Plus d'1 h 30</option></select>
+<select id="tri" aria-label="Tri"><option value="">Pertinence</option><option value="recent">Plus récents</option><option value="court">Plus courts</option><option value="long">Plus longs</option><option value="titre">Titre</option></select>
+<label><input type="checkbox" id="fav"> Favoris</label></div>
+<p id="sug"></p><p id="st" role="status"></p><main id="res" class="grid"></main><button id="more" hidden>Voir plus</button>
+<section id="ext"></section><dialog id="dlg"></dialog>
+<footer>Ciné n'héberge rien. La recherche parcourt le web. Elle ne garde que le français ou le sous-titré français. Elle ne mélange pas films, séries et documentaires.</footer>
+<script src="./js/app.js"></script></body></html>
